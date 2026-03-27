@@ -1,0 +1,244 @@
+html, body {
+    margin: 0px;
+    height: 100%;
+}
+
+body {
+    max-height: 100vh;
+    overflow: hidden;
+    flex-direction: column;
+    display: flex;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav {
+    background-color: black;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+.nav li {
+    margin: 0px;
+}
+
+.nav a {
+    color: #f2f2f2;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-size: 15px;
+    display: block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav a:hover,
+.nav a.active {
+    background-color: gray;
+    color: white;
+}
+
+.box {
+    max-width: 1000px;
+    max-height: 1000px;
+    border-radius: 20px;
+    height: 80%;
+    width: 55%;
+    border-top: 5px solid #6c757d;
+    background-color: white;
+    margin: 30px auto;
+     text-align: center;
+     padding-top: 30px;
+}
+
+.box img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px #6c757d solid;
+    padding: 3px;
+    justify-content: center;
+}
+
+.box h2 {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box p {
+    text-align: justify;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto;
+    margin-left: 35px;
+    margin-right: 35px;
+
+
+}
+
+.boxAbout {
+    max-width: 1000px;
+    max-height: 1000px;
+    border-radius: 20px;
+    height: 80%;
+    width: 55%;
+    border-top: 5px solid #5a7d9a;
+    background-color: white;
+    margin: 30px auto;
+     text-align: center;
+     padding-top: 30px;
+}
+
+
+.boxAbout img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px #5a7d9a solid;
+    padding: 3px;
+    justify-content: center;
+}
+
+.boxAbout h2 {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.boxAbout p {
+    text-align: justify;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto;
+    margin-left: 35px;
+    margin-right: 35px;
+
+
+}
+
+
+.boxService {
+    max-width: 1000px;
+    max-height: 1000px;
+    border-radius: 20px;
+    height: 80%;
+    width: 55%;
+    border-top: 5px solid #495057;
+    background-color: white;
+    margin: 30px auto;
+     text-align: center;
+     padding-top: 30px;
+}
+
+
+.boxService img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px #495057 solid;
+    padding: 3px;
+    justify-content: center;
+}
+
+.boxService h2 {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.boxService p {
+    text-align: justify;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto;
+    margin-left: 35px;
+    margin-right: 35px;
+
+
+}
+
+
+.boxContact {
+    max-width: 1000px;
+    max-height: 1000px;
+    border-radius: 20px;
+    height: 80%;
+    width: 55%;
+    border-top: 5px solid #343a40;
+    background-color: white;
+    margin: 30px auto;
+     text-align: center;
+     padding-top: 30px;
+}
+
+
+.boxContact img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px #343a40 solid;
+    padding: 3px;
+    justify-content: center;
+}
+
+.boxContact h2 {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+
+.contact-form input {
+    margin-top: 1px;
+    padding: 7px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 10px;
+    margin-bottom: 5px;
+}
+
+.contact-form button {
+    margin-top: 0px;
+    padding: 7px;
+    background-color: black;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    color: black;
+    border-top: 1px solid gray;
+    padding: 15px;
+    text-align: center;
+}
